@@ -8,3 +8,11 @@
 - 2025-11-25T12:37:03Z | **Phase2.2** | `bvp_scale_labels` — Auto-scaled BVP to Hz; rechecked ranges; enforced binary labels → 2025-11-25T12:37:03Z_Phase2.2_bvp_scale_labels_baa297a5.json
 - 2025-11-25T12:38:35Z | **Phase2.2** | `bvp_scale_labels` — Auto-scaled BVP to Hz; rechecked ranges; enforced binary labels → 2025-11-25T12:38:35Z_Phase2.2_bvp_scale_labels_2a8e971a.json
 - 2025-11-25T12:38:48Z | **Phase2.3** | `exclude_bvp_peakfreq` — Excluded BVP_peak_freq from QC/modeling; rechecked QC; froze qc3 dataset → 2025-11-25T12:38:48Z_Phase2.3_exclude_bvp_peakfreq_a4fcc49a.json
+- 2025-11-25T16:44:47Z | **Phase0** | `dummy` — Repo & audit scaffolding validated → 2025-11-25T16:44:47Z_Phase0_dummy_d296b386.json
+- 2025-11-25T16:44:47Z | **Phase0** | `dummy` — Repo & audit scaffolding validated → 2025-11-25T16:44:47Z_Phase0_dummy_d296b386.json
+- 2025-11-25T16:44:48Z | **Phase1** | `ingest_schema` — CSV loaded; dtypes enforced; gates checked → 2025-11-25T16:44:48Z_Phase1_ingest_schema_f3e9c5d8.json
+- 2025-11-25T16:44:49Z | **Phase1** | `freeze_and_target_sanity` — Dropped index col; removed unlabeled rows; saved clean CSV/Parquet; class balance & crosstab → 2025-11-25T16:44:49Z_Phase1_freeze_and_target_sanity_b607b3ff.json
+- 2025-11-25T16:45:10Z | **Phase2** | `eda_qc` — Distributions, correlation, physiologic QC, class balance per subject → 2025-11-25T16:45:10Z_Phase2_eda_qc_3f46e543.json
+- 2025-11-25T16:45:10Z | **Phase2.1** | `qc_fixes` — Applied BVP unit fix (conditional), clipped TEMP_mean, added outlier flags, re-ran QC → 2025-11-25T16:45:10Z_Phase2.1_qc_fixes_284a8462.json
+- 2025-11-25T16:45:10Z | **Phase2.2** | `bvp_scale_labels` — Auto-scaled BVP to Hz; rechecked ranges; enforced binary labels → 2025-11-25T16:45:10Z_Phase2.2_bvp_scale_labels_1e282e6b.json
+- 2025-11-25T16:45:10Z | **Phase2.3** | `exclude_bvp_peakfreq` — Excluded BVP_peak_freq from QC/modeling; rechecked QC; froze qc3 dataset → 2025-11-25T16:45:10Z_Phase2.3_exclude_bvp_peakfreq_038b793f.json

@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2025-11-25T16:45:10Z",
+  "phase": "Phase2.1",
+  "tag": "qc_fixes",
+  "description": "Applied BVP unit fix (conditional), clipped TEMP_mean, added outlier flags, re-ran QC",
+  "payload": {
+    "input": "data_stage/emoma_csv/merged_clean.csv",
+    "outputs": {
+      "csv": "data_stage/emoma_csv/merged_qc.csv",
+      "parquet": "data_stage/emoma_csv/merged_qc.parquet"
+    },
+    "tables": {
+      "qc_summary": "reports/tables/qc_summary.csv",
+      "range_violations_after": "reports/tables/range_violations_after.csv"
+    },
+    "flags": {
+      "TEMP_outlier_flagged_pct_before": 4.075,
+      "BVP_outlier_flagged_pct_before": 100.0,
+      "bvp_unit_fix_applied": false
+    },
+    "gate_after_fixes": [
+      "Physiologic range violations >2% after fixes in: BVP_peak_freq"
+    ]
+  }
+}

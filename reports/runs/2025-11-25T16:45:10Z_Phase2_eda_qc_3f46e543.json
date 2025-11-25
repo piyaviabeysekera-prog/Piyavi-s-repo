@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2025-11-25T16:45:10Z",
+  "phase": "Phase2",
+  "tag": "eda_qc",
+  "description": "Distributions, correlation, physiologic QC, class balance per subject",
+  "payload": {
+    "figures": {
+      "eda_distributions": "reports/figures/eda_distributions.png",
+      "corr_heatmap": "reports/figures/corr_heatmap.png"
+    },
+    "tables": {
+      "class_balance_by_subject": "reports/tables/class_balance_by_subject.csv",
+      "range_violations": "reports/tables/range_violations.csv"
+    },
+    "gate_failures": null
+  }
+}
