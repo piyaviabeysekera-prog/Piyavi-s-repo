@@ -1,0 +1,2 @@
+rows_before,rows_after,dropped_nonbinary_labels,label_values_before,label_values_after,BVP_scale_applied,BVP_median_before,BVP_median_after
+1178,823,355,"[0, 1, 2]","[0, 1]",1.0,0.1311475409836065,0.1311475409836065

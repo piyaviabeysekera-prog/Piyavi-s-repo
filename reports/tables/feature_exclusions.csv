@@ -1,0 +1,2 @@
+feature,reason,action
+BVP_peak_freq,"100% physiologic violation; likely not a frequency (e.g., peak count or zeros). To be re-derived from raw BVP later.",excluded_from_qc_and_modeling_for_now

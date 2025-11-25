@@ -1,0 +1,18 @@
+{
+  "timestamp_utc": "2025-11-25T12:38:48Z",
+  "phase": "Phase2.3",
+  "tag": "exclude_bvp_peakfreq",
+  "description": "Excluded BVP_peak_freq from QC/modeling; rechecked QC; froze qc3 dataset",
+  "payload": {
+    "inputs": "data_stage/emoma_csv/merged_qc2.csv",
+    "outputs": {
+      "csv": "data_stage/emoma_csv/merged_qc3.csv",
+      "parquet": "data_stage/emoma_csv/merged_qc3.parquet"
+    },
+    "tables": {
+      "range_violations_after_v3": "reports/tables/range_violations_after_v3.csv",
+      "feature_exclusions": "reports/tables/feature_exclusions.csv"
+    },
+    "gate_passed": true
+  }
+}

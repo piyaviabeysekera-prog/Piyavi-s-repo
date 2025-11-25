@@ -1,0 +1,17 @@
+{
+  "timestamp_utc": "2025-11-25T12:30:30Z",
+  "phase": "Phase1",
+  "tag": "freeze_and_target_sanity",
+  "description": "Dropped index col; removed unlabeled rows; saved clean CSV/Parquet; class balance & crosstab",
+  "payload": {
+    "clean_files": {
+      "csv": "data_stage/emoma_csv/merged_clean.csv",
+      "parquet": "data_stage/emoma_csv/merged_clean.parquet"
+    },
+    "tables": {
+      "class_balance": "reports/tables/class_balance.csv",
+      "subject_label_crosstab": "reports/tables/subject_label_crosstab.csv",
+      "subjects_single_class": "reports/tables/subjects_single_class.csv"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "timestamp_utc": "2025-11-25T12:27:05Z",
+  "phase": "Phase0",
+  "tag": "dummy",
+  "description": "Repo & audit scaffolding validated",
+  "payload": {
+    "env": "colab",
+    "note": "Phase 0 dummy run to validate scaffolding.",
+    "checks": {
+      "python_ok": true
+    }
+  }
+}

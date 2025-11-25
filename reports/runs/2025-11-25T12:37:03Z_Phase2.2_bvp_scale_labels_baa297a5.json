@@ -1,0 +1,64 @@
+{
+  "timestamp_utc": "2025-11-25T12:37:03Z",
+  "phase": "Phase2.2",
+  "tag": "bvp_scale_labels",
+  "description": "Auto-scaled BVP to Hz; rechecked ranges; enforced binary labels",
+  "payload": {
+    "inputs": "data_stage/emoma_csv/merged_qc.csv",
+    "outputs": {
+      "csv": "data_stage/emoma_csv/merged_qc2.csv",
+      "parquet": "data_stage/emoma_csv/merged_qc2.parquet"
+    },
+    "tables": {
+      "qc_summary_v2": "reports/tables/qc_summary_v2.csv",
+      "range_violations_after_v2": "reports/tables/range_violations_after_v2.csv"
+    },
+    "BVP_stats_before": {
+      "q01": 0.0452488687782805,
+      "q05": 0.0633484162895927,
+      "median": 0.1311475409836065,
+      "q95": 0.1899539326101357,
+      "q99": 0.2579185520361991
+    },
+    "BVP_stats_after": {
+      "q01": 0.0452488687782805,
+      "q05": 0.0633484162895927,
+      "median": 0.1311475409836065,
+      "q95": 0.1899539326101357,
+      "q99": 0.2579185520361991,
+      "applied_scale": 1.0
+    },
+    "range_gate": [
+      {
+        "feature": "BVP_peak_freq",
+        "invalid_count_after": 1178,
+        "invalid_pct_after": 100.0
+      },
+      {
+        "feature": "EDA_phasic_mean",
+        "invalid_count_after": 0,
+        "invalid_pct_after": 0.0
+      },
+      {
+        "feature": "EDA_mean",
+        "invalid_count_after": 0,
+        "invalid_pct_after": 0.0
+      },
+      {
+        "feature": "TEMP_mean",
+        "invalid_count_after": 0,
+        "invalid_pct_after": 0.0
+      },
+      {
+        "feature": "TEMP_min",
+        "invalid_count_after": 0,
+        "invalid_pct_after": 0.0
+      },
+      {
+        "feature": "TEMP_max",
+        "invalid_count_after": 0,
+        "invalid_pct_after": 0.0
+      }
+    ]
+  }
+}

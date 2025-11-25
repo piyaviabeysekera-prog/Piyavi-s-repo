@@ -1,0 +1,19 @@
+{
+  "timestamp_utc": "2025-11-25T12:30:10Z",
+  "phase": "Phase1",
+  "tag": "ingest_schema",
+  "description": "CSV loaded; dtypes enforced; gates checked",
+  "payload": {
+    "input": "data_stage/emoma_csv/merged.csv",
+    "shape": [
+      823,
+      59
+    ],
+    "subjects": 15,
+    "artifacts": {
+      "schema_summary": "reports/tables/schema_summary.csv",
+      "missingness": "reports/tables/missingness.csv",
+      "subject_counts": "reports/tables/subject_counts.csv"
+    }
+  }
+}
